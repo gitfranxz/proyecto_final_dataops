@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TechNova Perú</title>
+</head>
+<body>
+    <h1>Bienvenido a TechNova Perú</h1>
+    <p>Soluciones tecnológicas para pequeñas y medianas empresas.</p>
+</body>
+</html>
